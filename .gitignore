@@ -1,0 +1,23 @@
+# Local agent and tool state
+.agents/
+.codex/
+
+# Generated or temporary working files
+tmp/
+output/
+docx_pages/
+extracted_docx/
+render_second/
+大物离散线代高数/
+
+# System and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak
+*.swp
+
+# Windows shortcuts should not be versioned as source material
+*.lnk
